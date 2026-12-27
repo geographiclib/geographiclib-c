@@ -664,7 +664,7 @@ extern "C" {
    *   counter-clockwise) traversal counts as a positive area.
    * @param[in] sign if non-zero then return a signed result for the area if
    *   the polygon is traversed in the "wrong" direction instead of returning
-   *   the area for the rest of the earth.
+   *   the area of the complementary region.
    * @param[out] pA pointer to the area of the polygon (meters<sup>2</sup>);
    *   only set if \e polyline is non-zero in the call to geod_polygon_init().
    * @param[out] pP pointer to the perimeter of the polygon or length of the
@@ -721,7 +721,7 @@ extern "C" {
    *   counter-clockwise) traversal counts as a positive area.
    * @param[in] sign if non-zero then return a signed result for the area if
    *   the polygon is traversed in the "wrong" direction instead of returning
-   *   the area for the rest of the earth.
+   *   the area of the complementary region.
    * @param[out] pA pointer to the area of the polygon (meters<sup>2</sup>);
    *   only set if \e polyline is non-zero in the call to geod_polygon_init().
    * @param[out] pP pointer to the perimeter of the polygon or length of the
@@ -754,7 +754,7 @@ extern "C" {
    *   counter-clockwise) traversal counts as a positive area.
    * @param[in] sign if non-zero then return a signed result for the area if
    *   the polygon is traversed in the "wrong" direction instead of returning
-   *   the area for the rest of the earth.
+   *   the area of the complementary region.
    * @param[out] pA pointer to the area of the polygon (meters<sup>2</sup>);
    *   only set if \e polyline is non-zero in the call to geod_polygon_init().
    * @param[out] pP pointer to the perimeter of the polygon or length of the

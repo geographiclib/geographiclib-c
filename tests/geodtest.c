@@ -845,7 +845,7 @@ static int GeodSolve94(void) {
 static int GeodSolve96(void) {
   /* Failure with long doubles found with test case from Nowak + Nowak Da
    * Costa (2022).  Problem was using somg12 > 1 as a test that it needed
-   * to be set when roundoff could result in somg12 slightly bigger that 1.
+   * to be set when roundoff could result in somg12 slightly bigger than 1.
    * Found + fixed 2022-03-30. */
   double S12;
   struct geod_geodesic g;

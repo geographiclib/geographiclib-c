@@ -46,7 +46,7 @@ cp -p tests/geod{,sign}test.c $PROJDIR/src/tests/
 
 also changes needed in
   docs/source/apps/geod.rst
-  docs/source/geodesic.rst
+  docs/source/geodesic.rst  ** FIX circumlocution in defn of m12 **
   src/apps/geod_interface.cpp
   src/apps/bin_geod.cmake
   src/init.cpp
