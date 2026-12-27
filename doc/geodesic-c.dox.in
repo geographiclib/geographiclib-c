@@ -12,7 +12,7 @@
 \mainpage Geodesic routines implemented in C
 \author Charles F. F. Karney (karney@alum.mit.edu)
 \version @PROJECT_VERSION@
-\date 2025-08-18
+\date 2026-12-28
 
 \section abstract-c Abstract
 
@@ -308,6 +308,12 @@ You can check the version of the geodesic library with, e.g.,
 @endcode
 
 \page changes Change log
+
+ - <a href="../2.3/index.html">Version 2.3</a>
+   (released 2026-12-28)
+   - Fix bug in geodesic inverse calculation with long geodesics which
+     are extremely close to the equator.  The error in the returned
+     distance was about 0.2 mm.
 
  - <a href="../2.2/index.html">Version 2.2</a>
    (released 2025-08-18)
