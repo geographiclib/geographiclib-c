@@ -24,7 +24,7 @@ revolution in a C program.  It is incorporated into
 <a href="https://proj.org/geodesic.html">PROJ</a> and many people might
 prefer to use these routines via PROJ.
 
-This an implementation in C of the geodesic algorithms described in
+This is an implementation in C of the geodesic algorithms described in
 - C. F. F. Karney,
   <a href="https://doi.org/10.1007/s00190-012-0578-z">
   Algorithms for geodesics</a>,
@@ -151,7 +151,7 @@ computational backend for
 <a href="https://proj.org/apps/geod.html">geod(1)</a> and to implement
 some projections.
 
-If PROJ is installed on your system, that you can compiled your
+If PROJ is installed on your system, then you can compile your
 application with <a href="https://www.cmake.org">cmake</a>.  A skeleton
 <code>CMakeLists.txt</code> is
 \include proj-example/CMakeLists.txt
@@ -196,7 +196,7 @@ Other points to note for PROJ programmers:
 The PROJ library (especially as provided as part of a Linux
 distribution) may lag behind the code documented here by about a year.
 
-Download the source code from as a tarball from
+Download the source code as a tarball from
 
 - https://sourceforge.net/projects/geographiclib/files/distrib-C
 
@@ -262,7 +262,7 @@ Simple geodesic problems:
   M12, \e M21, \e S12, to be computed.  You can also specify the
   distance in the direct problem in terms of the arc length \e a12,
   instead of the distance \e s12 using the ::GEOD_ARCMODE flag.
-  Additionally you can keep track of how many times a geodsic encircles
+  Additionally you can keep track of how many times a geodesic encircles
   the ellipsoid with the ::GEOD_LONG_UNROLL flag.
 
 The library allows multiple points on a single geodesic line (specified
@@ -295,10 +295,10 @@ polygon "grows".
 - Call geod_polygon_testpoint() or geod_polygon_testedge() to compute
   the results if a vertex or edge were tentatively added.  This would
   allow a graphical user interface to continuously update the area and
-  length as the cursor is moved which selecting the next vertex.
+  length as the cursor is moved while selecting the next vertex.
 - geod_polygon_clear() reinitializes the polygon.
-- geod_polygonarea() is a convenience function of computing the area
-  directly using arrays latitudes and longitudes.
+- geod_polygonarea() is a convenience function for computing the area
+  directly using arrays of latitudes and longitudes.
 
 You can check the version of the geodesic library with, e.g.,
 @code{.c}
@@ -388,7 +388,7 @@ You can check the version of the geodesic library with, e.g.,
    (released 2017-04-09)
    - This is the version slated for the version of proj.4 after 4.9.4
      (tagged v1.48.1-c).
-   - Fix warnings messages from some compilers.
+   - Fix warning messages from some compilers.
    - Change default range for longitude and azimuth to
      (&minus;180&deg;, 180&deg;] (instead of
      [&minus;180&deg;, 180&deg;)).
